@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RSVP | Casamento Lorena & Attus</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fdfaf6;
+      margin: 0;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #4caf50, #81c784);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.1em;
+    }
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      color: #4caf50;
+      border-bottom: 2px solid #4caf50;
+      padding-bottom: 5px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      margin-bottom: 25px;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      margin-top: 20px;
+      background: #4caf50;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #43a047;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #777;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>Lorena & Attus</h1>
+  <p>02 de maio de 2026 • Nortelândia – MT</p>
+</header><section>
+  <div class="card">
+    <h2>Confirmação de Presença (RSVP)</h2>
+    <form>
+      <label>Nome completo</label>
+      <input type="text" placeholder="Digite seu nome" required /><label>Vai comparecer ao casamento?</label>
+  <select required>
+    <option value="">Selecione</option>
+    <option>Sim, estarei presente</option>
+    <option>Não poderei comparecer</option>
+  </select>
+
+  <label>Nome do acompanhante (se houver)</label>
+  <input type="text" placeholder="Opcional" />
+
+  <label>Filhos (se houver)</label>
+  <textarea placeholder="Nome(s) e idade(s)"></textarea>
+
+  <button type="submit">Confirmar Presença</button>
+</form>
+
+  </div>  <div class="card">
+    <h2>📖 Manual do Convidado</h2>
+    <p>💌 <strong>Confirme sua presença</strong><br>
+      Sua confirmação é muito importante para a organização do nosso grande dia.
+    </p><p>⛪ <strong>Participe da cerimônia</strong><br>
+  Ela é o momento mais especial e significativo do casamento.
+</p>
+
+<p>👰 <strong>Branco é a cor da noiva</strong><br>
+  Escolha outras cores para o seu traje, deixando o branco reservado para ela.
+</p>
+
+<p>🎉 <strong>Aproveite bastante</strong><br>
+  Celebre, sorria e curta cada momento conosco.
+</p>
+
+<p>🍰 <strong>Aguarde a liberação da mesa de doces</strong><br>
+  Tudo será liberado no momento certo para todos aproveitarem.
+</p>
+
+<p>🌸 <strong>Não leve a decoração para casa</strong><br>
+  A não ser que seja liberado pelos noivos ou pela organização.
+</p>
+
+<p>🚫 <strong>Convidado não convida</strong><br>
+  Cada presença foi pensada com carinho.
+</p>
+
+<p>⏰ <strong>Não atrase, seja pontual</strong><br>
+  Assim conseguimos começar tudo no horário previsto.
+</p>
+
+<p>📸 <strong>Não atrapalhe os fotógrafos</strong><br>
+  Eles estão ali para registrar cada detalhe desse dia único.
+</p>
+
+<p>🤍 <strong>Não saia sem se despedir dos noivos</strong><br>
+  Sua despedida é tão importante quanto sua chegada.
+</p>
+
+<p>📵 <strong>Deixe seu celular no silencioso</strong><br>
+  Especialmente durante a cerimônia.
+</p>
+
+<p>💬 <strong>Não faça comentários negativos</strong><br>
+  Espalhe amor, respeito e alegria.
+</p>
+
+  </div>
+</section><footer>
+  <p>Com carinho, Lorena & Attus ❤️</p>
+</footer></body>
+</html>
